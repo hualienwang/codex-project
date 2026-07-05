@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">新北國小 60 週年校慶 Logo</title>
+  <desc id="desc">圓形校慶徽章，中央是數字 60 與校門拱形。</desc>
+  <rect width="240" height="240" rx="48" fill="#fffaf0"/>
+  <circle cx="120" cy="120" r="96" fill="#f2b544" stroke="#243024" stroke-width="8"/>
+  <path d="M52 152h136v34H52z" fill="#2f7d4f" stroke="#243024" stroke-width="7"/>
+  <path d="M70 152V92c0-22 18-40 40-40h20c22 0 40 18 40 40v60" fill="#fffaf0" stroke="#243024" stroke-width="7"/>
+  <path d="M91 152V99c0-12 9-21 21-21h16c12 0 21 9 21 21v53" fill="#6daedb" stroke="#243024" stroke-width="6"/>
+  <text x="120" y="142" text-anchor="middle" font-family="Georgia, serif" font-size="68" font-weight="900" fill="#c94f3d" stroke="#243024" stroke-width="2">60</text>
+  <text x="120" y="214" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-size="24" font-weight="900" fill="#243024">新北國小</text>
+</svg>

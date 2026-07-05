@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>2026 新北國小 60 週年校慶園遊會</title>
+    <meta
+      name="description"
+      content="2026 新北國小 60 週年校慶園遊會活動官網，包含活動簡介、流程亮點與留言表單。"
+    >
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="網站導覽">
+      <a class="brand" href="#hero" aria-label="回到主視覺">
+        <img src="./assets/logo.svg" alt="新北國小 60 週年校慶 Logo">
+        <span>新北國小 60</span>
+      </a>
+      <nav>
+        <a href="#intro">活動簡介</a>
+        <a href="#program">活動流程</a>
+        <a href="#message">留言表單</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">2026 Anniversary Fair</p>
+          <h1>2026 新北國小 60 週年校慶園遊會</h1>
+          <dl class="event-meta" aria-label="活動資訊">
+            <div>
+              <dt>日期</dt>
+              <dd>2026 年 5 月 30 日（六）</dd>
+            </div>
+            <div>
+              <dt>地點</dt>
+              <dd>新北國小校園廣場與操場</dd>
+            </div>
+          </dl>
+          <a class="hero-action" href="#message">留下祝福</a>
+        </div>
+        <figure class="hero-photo">
+          <img src="./assets/gate-photo.svg" alt="新北國小校門活動主視覺">
+          <figcaption>六十年校門，迎接一日限定的校園市集</figcaption>
+        </figure>
+      </section>
+
+      <section id="intro" class="section intro-section">
+        <div class="section-label">活動簡介</div>
+        <div class="intro-grid">
+          <h2>把六十年的校園記憶，變成一場可以逛、可以聽、可以相遇的園遊會。</h2>
+          <div class="intro-text">
+            <p>
+              新北國小陪伴社區走過六十年，從第一屆畢業生的青春照片，到今天孩子們在操場奔跑的笑聲，
+              都是這座校園最珍貴的收藏。
+            </p>
+            <p>
+              這次校慶園遊會以「回家、共學、同樂」為主題，邀請師生、家長、校友與鄰里朋友一起回到校園。
+              班級攤位、校友演出、抽獎活動與祝福留言牆，會串起一整天熱鬧又有溫度的生日慶典。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="program" class="section program-section">
+        <div class="section-label">活動流程</div>
+        <h2>當天亮點</h2>
+        <div class="program-grid">
+          <article class="program-card">
+            <img src="./assets/icon-market.svg" alt="">
+            <h3>24 班園遊會</h3>
+            <p>每班設計一個特色攤位，從手作點心到闖關遊戲，讓校園變成孩子主導的假日市集。</p>
+          </article>
+          <article class="program-card">
+            <img src="./assets/icon-music.svg" alt="">
+            <h3>校友音樂會</h3>
+            <p>邀請歷屆校友回校演出，用熟悉旋律把畢業後的故事唱回操場中央。</p>
+          </article>
+          <article class="program-card">
+            <img src="./assets/icon-raffle.svg" alt="">
+            <h3>校慶抽獎</h3>
+            <p>完成闖關集章即可參加抽獎，獎項由家長會與社區店家共同贊助。</p>
+          </article>
+          <article class="program-card">
+            <img src="./assets/icon-memory.svg" alt="">
+            <h3>時光走廊</h3>
+            <p>展出老照片、校刊與學生作品，把不同年代的新北國小排成一條可散步的記憶路線。</p>
+          </article>
+          <article class="program-card">
+            <img src="./assets/icon-stage.svg" alt="">
+            <h3>社團舞台</h3>
+            <p>合唱、直笛、舞蹈與體育社團接力上台，讓孩子把平常練習的成果交給全校掌聲。</p>
+          </article>
+          <article class="program-card">
+            <img src="./assets/icon-blessing.svg" alt="">
+            <h3>祝福留言牆</h3>
+            <p>來賓可以寫下祝福，送給學校的下一個六十年，也送給正在長大的每一位孩子。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="message" class="section message-section">
+        <div class="section-label">留言表單</div>
+        <div class="message-layout">
+          <div>
+            <h2>留下你的校慶祝福</h2>
+            <p>
+              留言會透過 Netlify Forms 收集。部署後可在 Netlify 後台設定表單通知，
+              將每筆留言寄到 w638897a@gmail.com。
+            </p>
+          </div>
+          <form name="anniversary-message" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="anniversary-message">
+            <input type="hidden" name="subject" value="新北國小 60 週年校慶園遊會留言">
+            <p class="hidden-field">
+              <label>請勿填寫：<input name="bot-field"></label>
+            </p>
+            <label>
+              姓名
+              <input name="name" type="text" autocomplete="name" required placeholder="請輸入姓名">
+            </label>
+            <label>
+              Email
+              <input name="email" type="email" autocomplete="email" required placeholder="name@example.com">
+            </label>
+            <label>
+              留言
+              <textarea name="message" rows="5" required placeholder="寫下給學校的一句祝福"></textarea>
+            </label>
+            <button type="submit">送出留言</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>新北國小</strong>
+        <p>新北市新北區校園路 60 號 ｜ 02-2960-2026</p>
+      </div>
+      <div>
+        <p>活動日期：2026 年 5 月 30 日</p>
+        <p>© 2026 新北國小 60 週年校慶園遊會</p>
+      </div>
+    </footer>
+  </body>
+</html>

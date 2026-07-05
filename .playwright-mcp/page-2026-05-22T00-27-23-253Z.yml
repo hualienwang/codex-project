@@ -1,0 +1,86 @@
+- generic [active] [ref=e1]:
+  - banner "網站導覽" [ref=e2]:
+    - link "回到主視覺" [ref=e3] [cursor=pointer]:
+      - /url: "#hero"
+      - img "新北國小 60 週年校慶 Logo" [ref=e4]
+      - generic [ref=e5]: 新北國小 60
+    - navigation [ref=e6]:
+      - link "活動簡介" [ref=e7] [cursor=pointer]:
+        - /url: "#intro"
+      - link "活動流程" [ref=e8] [cursor=pointer]:
+        - /url: "#program"
+      - link "留言表單" [ref=e9] [cursor=pointer]:
+        - /url: "#message"
+  - main [ref=e10]:
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - paragraph [ref=e13]: 2026 Anniversary Fair
+        - heading "2026 新北國小 60 週年校慶園遊會" [level=1] [ref=e14]
+        - generic "活動資訊" [ref=e15]:
+          - generic [ref=e16]:
+            - term [ref=e17]: 日期
+            - definition [ref=e18]: 2026 年 5 月 30 日（六）
+          - generic [ref=e19]:
+            - term [ref=e20]: 地點
+            - definition [ref=e21]: 新北國小校園廣場與操場
+        - link "留下祝福" [ref=e22] [cursor=pointer]:
+          - /url: "#message"
+      - figure "六十年校門，迎接一日限定的校園市集" [ref=e23]:
+        - img "新北國小校門活動主視覺" [ref=e24]
+        - generic [ref=e25]: 六十年校門，迎接一日限定的校園市集
+    - generic [ref=e26]:
+      - generic [ref=e27]: 活動簡介
+      - generic [ref=e28]:
+        - heading "把六十年的校園記憶，變成一場可以逛、可以聽、可以相遇的園遊會。" [level=2] [ref=e29]
+        - generic [ref=e30]:
+          - paragraph [ref=e31]: 新北國小陪伴社區走過六十年，從第一屆畢業生的青春照片，到今天孩子們在操場奔跑的笑聲， 都是這座校園最珍貴的收藏。
+          - paragraph [ref=e32]: 這次校慶園遊會以「回家、共學、同樂」為主題，邀請師生、家長、校友與鄰里朋友一起回到校園。 班級攤位、校友演出、抽獎活動與祝福留言牆，會串起一整天熱鬧又有溫度的生日慶典。
+    - generic [ref=e33]:
+      - generic [ref=e34]: 活動流程
+      - heading "當天亮點" [level=2] [ref=e35]
+      - generic [ref=e36]:
+        - article [ref=e37]:
+          - heading "24 班園遊會" [level=3] [ref=e38]
+          - paragraph [ref=e39]: 每班設計一個特色攤位，從手作點心到闖關遊戲，讓校園變成孩子主導的假日市集。
+        - article [ref=e40]:
+          - heading "校友音樂會" [level=3] [ref=e41]
+          - paragraph [ref=e42]: 邀請歷屆校友回校演出，用熟悉旋律把畢業後的故事唱回操場中央。
+        - article [ref=e43]:
+          - heading "校慶抽獎" [level=3] [ref=e44]
+          - paragraph [ref=e45]: 完成闖關集章即可參加抽獎，獎項由家長會與社區店家共同贊助。
+        - article [ref=e46]:
+          - heading "時光走廊" [level=3] [ref=e47]
+          - paragraph [ref=e48]: 展出老照片、校刊與學生作品，把不同年代的新北國小排成一條可散步的記憶路線。
+        - article [ref=e49]:
+          - heading "社團舞台" [level=3] [ref=e50]
+          - paragraph [ref=e51]: 合唱、直笛、舞蹈與體育社團接力上台，讓孩子把平常練習的成果交給全校掌聲。
+        - article [ref=e52]:
+          - heading "祝福留言牆" [level=3] [ref=e53]
+          - paragraph [ref=e54]: 來賓可以寫下祝福，送給學校的下一個六十年，也送給正在長大的每一位孩子。
+    - generic [ref=e55]:
+      - generic [ref=e56]: 留言表單
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - heading "留下你的校慶祝福" [level=2] [ref=e59]
+          - paragraph [ref=e60]: 留言會透過 Netlify Forms 收集。部署後可在 Netlify 後台設定表單通知， 將每筆留言寄到 w638897a@gmail.com。
+        - generic [ref=e61]:
+          - generic [ref=e62]:
+            - text: 姓名
+            - textbox "姓名" [ref=e63]:
+              - /placeholder: 請輸入姓名
+          - generic [ref=e64]:
+            - text: Email
+            - textbox "Email" [ref=e65]:
+              - /placeholder: name@example.com
+          - generic [ref=e66]:
+            - text: 留言
+            - textbox "留言" [ref=e67]:
+              - /placeholder: 寫下給學校的一句祝福
+          - button "送出留言" [ref=e68] [cursor=pointer]
+  - contentinfo [ref=e69]:
+    - generic [ref=e70]:
+      - strong [ref=e71]: 新北國小
+      - paragraph [ref=e72]: 新北市新北區校園路 60 號 ｜ 02-2960-2026
+    - generic [ref=e73]:
+      - paragraph [ref=e74]: 活動日期：2026 年 5 月 30 日
+      - paragraph [ref=e75]: © 2026 新北國小 60 週年校慶園遊會

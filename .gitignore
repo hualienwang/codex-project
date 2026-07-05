@@ -1,0 +1,28 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+node_modules/
+# Gmail OAuth credentials (DO NOT COMMIT)
+credentials.json
+token.json
+
+# Processed message IDs tracker
+.processed_message_ids
+
+# CSV backups
+*.bak.*
+transactions_new.csv
+migration_debug.csv
+
+# Editor/OS files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

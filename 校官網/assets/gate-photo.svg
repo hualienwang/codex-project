@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" role="img" aria-labelledby="title desc">
+  <title id="title">新北國小大門照片風格主視覺</title>
+  <desc id="desc">插畫式校門、紅磚牆、旗幟與園遊會攤位。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#9bd4f5"/>
+      <stop offset="1" stop-color="#fff7d6"/>
+    </linearGradient>
+    <pattern id="brick" width="70" height="34" patternUnits="userSpaceOnUse">
+      <rect width="70" height="34" fill="#c94f3d"/>
+      <path d="M0 17h70M35 0v17M0 17v17M35 17v17" fill="none" stroke="#8f352b" stroke-width="3" opacity=".42"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1125" fill="url(#sky)"/>
+  <circle cx="700" cy="150" r="78" fill="#f2b544" stroke="#243024" stroke-width="8"/>
+  <path d="M0 760c190-90 345-90 535 0s285 92 365 43v322H0z" fill="#78b66c"/>
+  <path d="M0 850c250-55 470-42 900 6v269H0z" fill="#2f7d4f"/>
+  <path d="M105 465h690v290H105z" fill="url(#brick)" stroke="#243024" stroke-width="10"/>
+  <path d="M180 754V372c0-96 78-174 174-174h192c96 0 174 78 174 174v382" fill="#fffaf0" stroke="#243024" stroke-width="12"/>
+  <path d="M260 754V405c0-53 43-96 96-96h188c53 0 96 43 96 96v349" fill="#6daedb" stroke="#243024" stroke-width="10"/>
+  <path d="M292 754V438c0-34 28-62 62-62h192c34 0 62 28 62 62v316" fill="#fffaf0" opacity=".45"/>
+  <path d="M200 248h500v72H200z" fill="#2f7d4f" stroke="#243024" stroke-width="10"/>
+  <text x="450" y="297" text-anchor="middle" font-family="Georgia, serif" font-size="45" font-weight="900" fill="#fffaf0">新北國小</text>
+  <path d="M136 832h628" stroke="#243024" stroke-width="12" stroke-linecap="round"/>
+  <g transform="translate(115 790)">
+    <path d="M0 80h132V20H0z" fill="#fffaf0" stroke="#243024" stroke-width="7"/>
+    <path d="M-10 20h152L112-32H20z" fill="#f2b544" stroke="#243024" stroke-width="7"/>
+    <text x="66" y="62" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-size="24" font-weight="900" fill="#243024">24班</text>
+  </g>
+  <g transform="translate(640 785)">
+    <path d="M0 90h138V24H0z" fill="#fffaf0" stroke="#243024" stroke-width="7"/>
+    <path d="M-12 24h162L120-28H18z" fill="#c94f3d" stroke="#243024" stroke-width="7"/>
+    <text x="69" y="67" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-size="24" font-weight="900" fill="#243024">校友</text>
+  </g>
+  <path d="M158 160c38 22 76 22 114 0v88c-38 22-76 22-114 0z" fill="#c94f3d" stroke="#243024" stroke-width="7"/>
+  <path d="M743 190c-42 22-84 22-126 0v92c42 22 84 22 126 0z" fill="#f2b544" stroke="#243024" stroke-width="7"/>
+  <text x="450" y="1040" text-anchor="middle" font-family="Georgia, serif" font-size="78" font-weight="900" fill="#fffaf0" stroke="#243024" stroke-width="4">60th Fair</text>
+</svg>

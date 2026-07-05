@@ -1,0 +1,6 @@
+- main [ref=e2]:
+  - img "新北國小 60 週年校慶 Logo" [ref=e3]
+  - heading "留言已送出" [level=1] [ref=e4]
+  - paragraph [ref=e5]: 謝謝你把祝福送給新北國小。校慶當天，我們在校園見。
+  - link "回到活動官網" [ref=e6] [cursor=pointer]:
+    - /url: /
